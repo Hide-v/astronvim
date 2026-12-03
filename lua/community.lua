@@ -7,10 +7,8 @@ return {
   "AstroNvim/astrocommunity",
   { import = "astrocommunity.pack.lua" },
   { import = "astrocommunity.pack.rust" },
-  { import = "astrocommunity.pack.cs" },
-  { import = "astrocommunity.pack.json" },
-  { import = "astrocommunity.pack.vue" },
   { import = "astrocommunity.pack.markdown" },
+  { import = "astrocommunity.pack.nix" },
 
   { import = "astrocommunity.colorscheme.catppuccin" },
   { import = "astrocommunity.icon.mini-icons" },
